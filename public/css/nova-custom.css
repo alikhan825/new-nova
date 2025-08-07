@@ -1,0 +1,21 @@
+/* Hide Dashboard menu item */
+.nova-sidebar-menu a[href*="dashboard"],
+.nova-sidebar-menu a[href*="dashboards"],
+.nova-sidebar-menu .sidebar-item[data-testid*="dashboard"],
+.nova-sidebar-menu .sidebar-item[data-testid*="Dashboard"] {
+    display: none !important;
+}
+
+/* Alternative selectors for different Nova versions */
+.sidebar-menu a[href*="dashboard"],
+.sidebar-menu a[href*="dashboards"],
+.sidebar-menu .sidebar-item[data-testid*="dashboard"],
+.sidebar-menu .sidebar-item[data-testid*="Dashboard"] {
+    display: none !important;
+}
+
+/* Hide any menu item containing "Dashboard" text */
+.sidebar-menu .sidebar-item:has(a:contains("Dashboard")),
+.nova-sidebar-menu .sidebar-item:has(a:contains("Dashboard")) {
+    display: none !important;
+} 
